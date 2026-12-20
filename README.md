@@ -6,7 +6,7 @@ A vLLM-style LLM serving engine for Simple and SimpleOS.
 
 Part of the [Simple](https://github.com/ormastes/simple) ecosystem; see also [simply](https://github.com/ormastes/simply).
 
-This repository holds the service binary, deployment notes and integration tests. The reusable library code lives in the main `simple` repo under `src/lib/gc_async_mut/svllm/`.
+This repository holds the service entry point and status notes. Unit specs for the planned library live in the main `simple` repo under `test/01_unit/lib/gc_async_mut/svllm/`.
 
 ## Status
 
