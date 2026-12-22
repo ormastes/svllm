@@ -1,0 +1,3 @@
+strings |id, value|
+
+bugs |id, severity, status, title, file, line, reproducible_by, created_at, updated_at, valid|
